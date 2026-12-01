@@ -1,10 +1,10 @@
 import sys
 print("Shopping Application Details")
-shoes = int(sys.argv[1] )
-clothes = int(sys.argv[2] )
-smartphone = int(sys.argv[3])
-smartwatch = int(sys.argv[4])
-speaker = int(sys.argv[5])
+shoes = (sys.argv[1] )
+clothes = (sys.argv[2] )
+smartphone = (sys.argv[3])
+smartwatch = (sys.argv[4])
+speaker = (sys.argv[5])
 
 total = shoes + clothes + smartphone + smartwatch + speaker 
 
